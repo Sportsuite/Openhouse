@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Sender Dashboard</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #111827;
+      --panel-2: #1f2937;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #3b82f6;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 16px;
+    }
+
+    .dashboard {
+      height: calc(100vh - 32px);
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #0b1220, #0f172a);
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(17, 24, 39, 0.95);
+      backdrop-filter: blur(6px);
+    }
+
+    .title {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .settings-btn {
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .settings-btn:hover {
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .main {
+      flex: 1;
+      display: grid;
+      grid-template-rows: 70% 30%;
+    }
+
+    .top {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .panel h2 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .panel p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.35;
+    }
+
+    .bottom {
+      padding: 12px;
+      display: grid;
+    }
+
+    .bottom .panel {
+      width: 100%;
+      height: 100%;
+      justify-content: center;
+      align-items: flex-start;
+    }
+  </style>
+</head>
+<body>
+  <div class="dashboard">
+    <header class="header">
+      <h1 class="title">Email Sender Version 1 Build This</h1>
+      <button class="settings-btn" type="button">Settings</button>
+    </header>
+
+    <main class="main">
+      <section class="top">
+        <article class="panel">
+          <h2>Extractor</h2>
+          <p>Collect and parse leads, contact details, and campaign input data from your configured sources.</p>
+        </article>
+        <article class="panel">
+          <h2>Verifier</h2>
+          <p>Validate address quality, format, and deliverability before queuing any outbound communication.</p>
+        </article>
+        <article class="panel">
+          <h2>Sender</h2>
+          <p>Generate and send AI-personalized email campaigns with visibility into send status and cadence.</p>
+        </article>
+      </section>
+
+      <section class="bottom">
+        <article class="panel">
+          <h2>Bottom 30% Workspace</h2>
+          <p>Use this section for logs, campaign timeline, analytics, or AI prompt output.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
